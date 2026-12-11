@@ -1,0 +1,68 @@
+address,suburb,sold_date,price_aud,beds,baths,cars,land_m2,sale_type,notes
+159 Bronzewing Avenue,Ellenbrook,2026-09-21,925000,4,2,2,700,private treaty,Domain sold listing
+23 Oakhill Heights,Ellenbrook,2026-09-30,851000,4,2,2,,private treaty,Price via REIWA; land size not shown
+10 Wilding Boulevard,Ellenbrook,2026-10-01,800000,4,2,2,390,private treaty,Domain sold listing
+19 Brontie Avenue,Ellenbrook,2026-10-01,772000,4,2,2,362,private treaty,Domain sold listing
+70 Scindian Street,Ellenbrook,2026-10-05,770000,4,2,2,263,private treaty,Price via PropRadar; Domain price withheld
+8 Slade Avenue,Ellenbrook,2026-10-07,865000,4,2,2,510,private treaty,Price via PropRadar; Domain price withheld
+38 Westgrove Drive,Ellenbrook,2026-10-20,1000000,4,2,2,655,private treaty,Domain sold listing
+7 Colony Way,Ellenbrook,2026-10-20,,4,2,2,375,private treaty,Domain price withheld; OnTheHouse reported $750000 on 7 Oct 2026 but that conflicts with Domain sold date so left withheld
+4 Ensign Way,Ellenbrook,2026-11-06,780000,4,2,2,336,private treaty,Domain sold listing
+49 Bronzewing Avenue,Ellenbrook,2026-11-18,730000,4,2,2,700,private treaty,Price via agent social post; Domain price not shown
+23 Radiata Avenue,Ellenbrook,2026-11-30,720000,4,2,2,590,private treaty,Price via agent social post; Domain price withheld
+25 Calthorpe Street,Aveley,2026-09-22,850000,4,2,2,375,private treaty,Domain sold listing
+26 Relic Boulevard,Aveley,2026-10-19,755000,4,2,2,,private treaty,Price via RateMyAgent; land size not shown
+17 Virago Street,Aveley,2026-11-11,995000,4,2,2,450,private treaty,Domain sold listing
+27 Wraysbury Road,Aveley,2026-11-12,729000,4,2,2,300,private treaty,Price via realestate.com.au sold list
+11 Cribb Court,Baldivis,2026-09-17,830000,4,2,2,390,private treaty,Domain sold listing
+41 Patron Road,Baldivis,2026-09-25,790000,4,2,2,523,private treaty,Domain sold listing
+4 Herschel Avenue,Baldivis,2026-11-02,765000,4,2,2,336,private treaty,Price via PropRadar; Domain price withheld
+61 Huxtable Terrace,Baldivis,2026-11-03,915000,4,2,2,789,private treaty,Price via realestate.com.au / Elders; Domain price withheld
+19 Furnivall Parade,Baldivis,2026-11-11,715450,4,2,2,360,private treaty,Price via PropRadar; Domain price withheld
+33 Liesham Crescent,Baldivis,2026-11-16,750000,4,2,2,496,private treaty,Price via agent social post
+17 Montana Street,Baldivis,2026-11-17,,4,2,2,450,private treaty,Domain price withheld
+14 Lucan Lane,Baldivis,2026-11-18,700000,4,2,2,407,private treaty,Price via PropRadar; Domain price withheld
+21 Blaxland Terrace,Baldivis,2026-11-20,750000,4,2,2,444,private treaty,Domain sold listing
+23 Japoon Vista,Baldivis,2026-11-23,858000,4,2,2,431,private treaty,Domain sold listing
+24 Larkfield Ridge,Baldivis,2026-11-25,,4,2,2,450,private treaty,Domain price withheld
+17 Popran Street,Baldivis,2026-11-26,744000,4,2,2,315,private treaty,Domain sold listing
+42 Firebrand Grove,Baldivis,2026-12-01,700000,4,2,2,450,private treaty,Domain sold listing
+22 Cappuccino Drive,Baldivis,2026-12-03,803000,4,2,2,457,private treaty,Price via PropRadar; Domain price withheld; REIWA lists sold 30 Oct 2026
+43 Burlington Drive,Baldivis,2026-12-03,920000,4,2,2,473,private treaty,Domain sold listing
+37 Rivergums Boulevard,Baldivis,2026-12-03,975000,4,2,2,555,private treaty,Domain sold listing
+70 Price Parkway,Bertram,2026-09-18,760000,4,2,2,384,private treaty,Domain sold listing
+5 McCallum Parkway,Bertram,2026-10-02,850000,4,2,2,559,private treaty,Domain sold listing
+10 Valkyrie Place,Gosnells,2026-10-04,780000,4,2,2,689,private treaty,Domain sold listing
+23 Jacana Place,Gosnells,2026-11-10,785000,4,2,2,532,private treaty,Domain sold listing
+6 Trayner Close,Gosnells,2026-11-23,,4,2,2,528,private treaty,Domain price withheld
+4 Seventh Road,Armadale,2026-09-29,695000,4,2,2,1171,private treaty,Domain sold listing
+7 Damson Grove,Armadale,2026-10-26,850000,4,2,2,680,private treaty,Domain sold listing
+4 Baryna Street,Armadale,2026-11-02,,4,2,2,299,private treaty,Domain price not shown; land size from for-sale listing
+3 Coleus Way,Seville Grove,2026-10-05,830000,4,2,2,,private treaty,Domain sold listing; land size not shown
+13 Jonquil Loop,Seville Grove,2026-10-12,835000,4,2,2,508,private treaty,Domain sold listing
+21B Denning Court,Seville Grove,2026-10-29,675000,4,2,2,477,private treaty,Domain sold listing
+10 Donegal Court,Seville Grove,2026-11-10,,4,2,2,505,private treaty,Domain price withheld
+133 Huntingdale Road,Huntingdale,2026-11-20,,4,2,2,500,private treaty,Domain price withheld; guide was mid to high $800000s
+4 Bremer Way,Success,2026-10-06,,4,2,2,563,private treaty,Domain price withheld
+15 Sheffield Bend,Success,2026-11-23,,4,2,2,608,private treaty,Price withheld per The Agency suburb report
+23 Zircon Street,Treeby,2026-09-28,975000,4,2,2,313,private treaty,Domain sold listing
+111 Turquoise Boulevard,Treeby,2026-10-26,975000,4,2,2,375,private treaty,Domain sold listing
+78 Greensand Promenade,Treeby,2026-10-27,950500,4,2,2,375,private treaty,Domain sold listing
+18 Tamarind Road,Treeby,2026-10-28,990000,4,2,2,375,private treaty,Domain sold listing
+13 Canopus Loop,Hammond Park,2026-09-18,840000,4,2,2,448,private treaty,Domain sold listing
+2A Warrender Heights,Secret Harbour,2026-11-06,855000,4,2,2,570,private treaty,Domain sold listing
+32 Clarkshill Road,Secret Harbour,2026-11-02,850000,4,2,2,494,private treaty,Domain sold listing
+5 Tropea Place,Secret Harbour,2026-11-23,825000,4,2,2,619,private treaty,Domain sold listing
+6 Kumarina Drive,Secret Harbour,2026-11-24,950000,4,2,2,626,private treaty,Domain sold listing
+45 Greeson Parkway,Secret Harbour,2026-11-26,939000,4,2,2,647,private treaty,Domain sold listing
+4 Kumarina,Secret Harbour,2026-11-27,885300,4,2,2,626,private treaty,Domain sold listing
+16 Sao Vincente Parkway,Secret Harbour,2026-11-24,970000,4,2,2,693,private treaty,Domain sold listing
+22 Flagstaff Crest,Secret Harbour,2026-11-09,,4,2,2,751,private treaty,Domain price withheld
+68 Chesham Rise,Alkimos,2026-11-10,900000,4,2,2,531,private treaty,Domain sold listing
+3 Mayflower Avenue,Alkimos,2026-11-27,805000,4,2,2,300,private treaty,Domain sold listing
+39 Sistina Road,Ashby,2026-10-22,999000,4,2,2,584,private treaty,Domain sold listing
+19 Hennessy Drive,Ashby,2026-11-02,915000,4,2,2,559,private treaty,Domain sold listing
+8 Knox Court,Ballajura,2026-11-12,770000,4,2,2,534,private treaty,Domain sold listing
+365 Summerlakes Parade,Ballajura,2026-11-18,985000,4,2,2,803,private treaty,Domain sold listing
+16 Lorilet Court,Ballajura,2026-12-08,980000,4,2,2,890,private treaty,Domain sold listing
+91A Kingfisher Avenue,Ballajura,2026-11-05,,4,2,2,297,private treaty,Domain price withheld

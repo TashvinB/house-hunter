@@ -1,0 +1,132 @@
+address,suburb,sold_date,price_aud,beds,baths,cars,land_m2,sale_type,notes
+19 Sky Crescent,Pimpama,2026-09-12,925000,4,2,2,415,private treaty,
+50 Ascendancy Way,Upper Coomera,2026-09-14,940000,4,2,2,652,private treaty,
+67 Hanover Street,Pimpama,2026-09-14,992500,4,2,2,450,unknown,
+90 Dixon Drive,Pimpama,2026-09-14,920000,4,2,2,337,prior to auction,
+32 Bailey Court,Ormeau,2026-09-15,970000,4,2,2,419,private treaty,
+4 Rockford Street,Pimpama,2026-09-15,945000,4,2,2,384,private treaty,
+53 O'Reilly Street,Coomera,2026-09-15,945000,4,2,2,412,unknown,
+9 Elizabeth Street,Coomera,2026-09-15,924000,4,2,2,450,unknown,
+2 Oscar Close,Ormeau,2026-09-18,995000,4,2,2,610,private treaty,
+3 Manning Court,Pimpama,2026-09-21,866000,4,2,2,360,private treaty,
+12 Collingrove Circuit,Pimpama,2026-09-22,922000,4,2,2,455,auction,
+19 Rix Drive,Upper Coomera,2026-09-22,1000000,4,2,2,609,private treaty,
+19 Shenton Street,Nerang,2026-09-24,999000,4,2,2,462,unknown,
+23 Eumundi Street,Ormeau,2026-09-28,975000,4,2,2,,private treaty,land size not shown
+7 Jasmine Circuit,Ormeau,2026-09-28,875000,4,2,2,464,private treaty,
+14 Duranta Street,Ormeau,2026-09-29,930000,4,2,2,601,private treaty,sold date per realestate.com.au; Domain records 2026-09-15
+26 Mercer Street,Pimpama,2026-09-29,950000,4,2,2,300,private treaty,
+22 Azure Way,Coomera,2026-10-01,1000000,4,2,2,500,private treaty,
+8 Blackwattle Circuit,Arundel,2026-10-01,930000,4,2,2,334,private treaty,
+18 Greenwich Avenue,Pimpama,2026-10-02,900000,4,2,2,405,private treaty,
+38 Fawn Street,Upper Coomera,2026-10-02,911000,4,2,2,490,unknown,
+4 Mocha Way,Pimpama,2026-10-02,895000,4,2,2,660,private treaty,
+9 Village Boulevard,Pimpama,2026-10-02,950000,4,2,2,405,private treaty,
+10 Atoli Rise,Pacific Pines,2026-10-04,,4,2,2,747,private treaty,price withheld
+68 Wunburra Circle,Pacific Pines,2026-10-05,929500,4,2,2,527,private treaty,
+3 Kilkivan Drive,Ormeau,2026-10-06,855000,4,2,2,770,auction,
+57 Fountain Street,Pimpama,2026-10-06,950000,4,2,2,451,unknown,
+9 Peppertree Street,Pimpama,2026-10-06,900000,4,2,2,387,prior to auction,
+10 Elvire Street,Ormeau Hills,2026-10-07,970000,4,2,2,400,private treaty,sold date per realestate.com.au; Domain records 2026-09-21
+26 Southern Lights Street,Pimpama,2026-10-07,856000,4,2,2,617,unknown,
+29 Denham Circuit,Willow Vale,2026-10-07,912000,4,2,2,405,unknown,
+12 Paperbark Place,Ormeau,2026-10-08,975000,4,2,2,392,private treaty,sold date per realestate.com.au; Domain records 2026-09-24
+29 Amberwood Drive,Upper Coomera,2026-10-08,920000,4,2,2,505,private treaty,sold date per realestate.com.au; Domain records 2026-09-24
+16 Pinnacle Way,Pimpama,2026-10-11,,4,2,2,527,unknown,"4 bed/2 bath/2 car confirmed on listing; price not shown and absent from Domain <=$1m filtered list - may be over $1m, verify"
+20 Danbulla Street,Pimpama,2026-10-12,895000,4,2,2,344,private treaty,
+20 Pecan Drive,Upper Coomera,2026-10-12,999999,4,2,2,487,private treaty,sold date per realestate.com.au; Domain records 2026-09-25
+38 Runway Drive,Upper Coomera,2026-10-12,715000,4,2,2,450,private treaty,lowest priced sale in set
+33 Blueash Crescent,Oxenford,2026-10-13,975000,4,2,2,665,private treaty,
+35 Diamantina Circuit,Pacific Pines,2026-10-13,1000000,4,2,2,806,auction,
+5 Dorset Street,Pimpama,2026-10-13,950000,4,2,2,,auction,land size not shown
+84 Greenway Drive,Maudsland,2026-10-13,,4,2,2,700,unknown,price withheld
+106 Dixon Drive,Pimpama,2026-10-14,845000,4,2,2,409,private treaty,sold date per realestate.com.au; Domain records 2026-10-07
+215 Macdonnell Road,Tamborine Mountain,2026-10-14,,4,2,2,1012,unknown,price withheld
+7 Beaufort Crescent,Ormeau Hills,2026-10-14,970000,4,2,2,400,private treaty,
+22 Stinson Street,Coomera,2026-10-15,915000,4,2,2,401,unknown,
+4 Angourie Crescent,Pacific Pines,2026-10-15,999000,4,2,2,748,private treaty,
+18 Kingsford Drive,Upper Coomera,2026-10-16,950000,4,2,2,550,private treaty,
+22 Rix Drive,Upper Coomera,2026-10-16,975000,4,2,2,689,private treaty,sold date per realestate.com.au; Domain records 2026-09-16
+3 Ansett Way,Upper Coomera,2026-10-16,1000000,4,2,2,788,private treaty,
+6 Compton Street,Upper Coomera,2026-10-17,980000,4,2,2,678,private treaty,
+33 Blueash Street,Oxenford,2026-10-19,,4,2,2,665,unknown,price withheld
+6 Emily Street,Ormeau,2026-10-19,980000,4,2,2,562,private treaty,
+19 Daintree Drive,Coomera,2026-10-20,930000,4,2,2,600,private treaty,
+22 Treecreeper Crescent,Upper Coomera,2026-10-20,855000,4,2,2,524,auction,
+28 Cottrell Drive,Pimpama,2026-10-20,900000,4,2,2,469,private treaty,
+20 Portreeves Place,Arundel,2026-10-21,,4,2,2,769,private treaty,price garbled as $01 on Domain listing - treated as withheld
+25 Ludlow Crescent,Ormeau Hills,2026-10-21,875000,4,2,2,400,private treaty,sold date per realestate.com.au; Domain records 2026-09-28
+3 Harrison Place,Pimpama,2026-10-21,940000,4,2,2,623,private treaty,
+68 Wunburra Street,Pacific Pines,2026-10-21,,4,2,2,527,unknown,price withheld
+18 Madison Road,Coomera,2026-10-23,907000,4,2,2,,private treaty,land size not shown
+37 Macintyre Parade,Pacific Pines,2026-10-23,965000,4,2,2,562,private treaty,sold date per realestate.com.au; Domain records 2026-09-30
+8 Frogmouth Street,Upper Coomera,2026-10-23,935000,4,2,2,512,private treaty,
+19 Daniells Street,Ormeau,2026-10-26,960000,4,2,2,660,unknown,
+56 Lindeman Circuit,Pimpama,2026-10-26,1000000,4,2,2,317,private treaty,
+6 Atoli Rise,Pacific Pines,2026-10-26,980000,4,2,2,770,private treaty,
+8 Pineneedle Court,Oxenford,2026-10-26,960000,4,2,2,639,private treaty,sold date per realestate.com.au; Domain records 2026-10-12
+17 Linda Way,Upper Coomera,2026-10-27,913000,4,2,2,540,auction,
+20 Prefect Close,Upper Coomera,2026-10-27,905500,4,2,2,723,private treaty,
+13 Shelduck Street,Upper Coomera,2026-10-29,1000000,4,2,2,742,unknown,
+29 Shoalhaven Avenue,Pacific Pines,2026-10-29,972500,4,2,2,448,private treaty,
+20 Oscar Close,Ormeau,2026-10-30,940000,4,2,2,451,private treaty,
+22 Jones Road,Coomera,2026-10-30,960000,4,2,2,375,unknown,
+48 Brookside Circuit,Ormeau,2026-10-30,980000,4,2,2,500,private treaty,sold date per realestate.com.au; Domain records 2026-10-22
+4 Mocha Street,Pimpama,2026-11-02,,4,2,2,660,unknown,price withheld
+8 Blackwattle Street,Arundel,2026-11-02,,4,2,2,334,unknown,price withheld
+21 Katie Street,Pimpama,2026-11-03,935000,4,2,2,438,private treaty,
+2 Glasswing Drive,Upper Coomera,2026-11-04,927500,4,2,2,668,prior to auction,
+35 Matas Drive,Pimpama,2026-11-04,862500,4,2,2,406,auction,
+6 Nickel Street,Pimpama,2026-11-05,,4,2,2,418,private treaty,price withheld
+1 Freedman Street,Pimpama,2026-11-09,,4,2,2,456,unknown,price withheld
+17 Alexander Circuit,Pimpama,2026-11-09,,4,2,2,755,unknown,price withheld
+26 Balla Balla Circuit,Upper Coomera,2026-11-09,895000,4,2,2,441,unknown,
+26 Balla Balla Crescent,Ormeau Hills,2026-11-09,895000,4,2,2,441,private treaty,
+6 Silver Gull Street,Coomera,2026-11-09,,4,2,2,368,private treaty,price withheld
+6 Silver Gull Street,Pimpama,2026-11-09,,4,2,2,368,unknown,price withheld
+128 Universal Boulevard,Pimpama,2026-11-10,,4,2,2,1037,unknown,price withheld
+128 Universal Street,Oxenford,2026-11-10,,4,2,2,1037,private treaty,price withheld
+3 Clutha Street,Pimpama,2026-11-10,930000,4,2,2,1064,unknown,
+30 Dorretti Street,Pimpama,2026-11-10,906000,4,2,2,450,unknown,
+4 Gannet Place,Upper Coomera,2026-11-11,832500,4,2,2,559,auction,
+4 Gannet Street,Pimpama,2026-11-11,832500,4,2,2,559,unknown,
+7 Keppel Street,Pimpama,2026-11-11,900000,4,2,2,472,unknown,
+7 Keppel Way,Coomera,2026-11-11,900000,4,2,2,472,private treaty,
+50 Bedivere Street,Pimpama,2026-11-12,876000,4,2,2,576,unknown,
+116 Coomera Springs Boulevard,Upper Coomera,2026-11-13,,4,2,2,611,unknown,price withheld
+31 Terania Street,Upper Coomera,2026-11-13,905000,4,2,2,,unknown,
+641 Beechmont Road,Lower Beechmont,2026-11-17,880000,4,2,2,728,unknown,
+17 Forrestdale Street,Coomera,2026-11-18,913000,4,2,2,375,private treaty,
+17 Forrestdale Street,Pimpama,2026-11-18,913000,4,2,2,375,unknown,
+3 Fullbrook Street,Pimpama,2026-11-18,975000,4,2,2,600,auction,
+29 Gunther Avenue,Coomera,2026-11-20,905000,4,2,2,463,private treaty,
+29 Gunther Street,Pimpama,2026-11-20,905000,4,2,2,463,unknown,
+7 Nickel Street,Pimpama,2026-11-20,912000,4,2,2,438,private treaty,sold date also shown as 20 Nov 2026 on other Domain pages - verify; sold date per realestate.com.au; Domain records 2026-10-24
+48 Marshall Circuit,Coomera,2026-11-21,,4,2,2,490,private treaty,price withheld
+6 Brett Street,Pimpama,2026-11-22,850000,4,2,2,300,private treaty,
+39 Chrome Drive,Pimpama,2026-11-23,970000,4,2,2,435,private treaty,
+29 Kumnick Street,Pimpama,2026-11-24,1000000,4,2,2,620,unknown,
+12 Livingstone Street,Upper Coomera,2026-11-25,935000,4,2,2,720,auction,
+15 Corringle Close,Helensvale,2026-11-26,970000,4,2,2,900,private treaty,
+199 Riverstone Crossing,Maudsland,2026-11-26,1000000,4,2,2,506,unknown,also listed with study
+40 Milly Circuit,Ormeau,2026-11-26,850000,4,2,2,450,private treaty,
+10 Purlingbrook Street,Upper Coomera,2026-11-27,950000,4,2,2,511,private treaty,
+9 Karall Street,Ormeau,2026-11-27,882000,4,2,2,647,private treaty,also listed with study
+7 Avondale Drive,Pimpama,2026-11-30,855000,4,2,2,400,unknown,
+12 Talpa Street,Coomera,2026-12-01,,4,2,2,364,private treaty,price withheld
+14 Freesia Court,Ormeau,2026-12-01,900000,4,2,2,601,private treaty,also listed with study
+22 Valda Avenue,Coomera,2026-12-01,,4,2,2,482,private treaty,price withheld
+20 Roe Street,Upper Coomera,2026-12-02,925000,4,2,2,610,private treaty,
+21 Bottle Brush Circuit,Coomera,2026-12-03,990000,4,2,2,560,private treaty,
+7 Burghardt Court,Pimpama,2026-12-03,815000,4,2,2,360,private treaty,
+Lot 10 Heritage Court,Willow Vale,2026-12-03,992303,4,2,2,348,unknown,
+20 Riverbrooke Drive,Upper Coomera,2026-12-04,930000,4,2,2,617,private treaty,
+34 Pineview Drive,Oxenford,2026-12-04,,4,2,2,713,unknown,price withheld
+40 Dales Way,Coomera,2026-12-04,870000,4,2,2,313,private treaty,
+50 Denham Circuit,Willow Vale,2026-12-04,850000,4,2,2,402,unknown,
+16 Augusta Boulevard,Pimpama,2026-12-07,870000,4,2,2,375,prior to auction,
+19 Petra Street,Southport,2026-12-07,975000,4,2,2,615,private treaty,
+22 Waddiwong Road,Coomera,2026-12-08,,4,2,2,642,private treaty,price withheld
+35 Buchanan Circuit,Oxenford,2026-12-08,,4,2,2,573,private treaty,price withheld
+182 Goldmine Road,Ormeau,2026-12-09,,4,2,2,550,unknown,price withheld; also listed with study
+7 Jindabyne Court,Highland Park,2026-12-11,1000000,4,2,2,882,private treaty,
